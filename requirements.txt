@@ -1,0 +1,10 @@
+# Recommended Python: 3.11.x (Windows 11 and Linux)
+streamlit>=1.36,<2
+numpy>=1.26,<3
+pandas>=2.1,<3
+librosa>=0.10.2,<1
+soundfile>=0.12,<1
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+torch>=2.2
+sounddevice>=0.4.6,<1

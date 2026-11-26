@@ -1,0 +1,25 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+# Dataset recordings are fetched locally; do not push corpus files to GitHub.
+data/raw/*
+!data/raw/README.md
+data/source/*
+!data/source/README.md
+# Trained weights and generated evaluation outputs are reproducible artifacts.
+models/*.pt
+models/*.pth
+models/*.onnx
+reports/*
+!reports/README.md
+.DS_Store
+Thumbs.db
+# Ignore model weights and generated evaluation files in all subfolders
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.csv
+models/**/*.json

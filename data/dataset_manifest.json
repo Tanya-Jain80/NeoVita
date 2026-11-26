@@ -1,0 +1,29 @@
+{
+  "dataset_name": "Donate-a-Cry Corpus \u2014 cleaned and updated five-label subset",
+  "source_repository": "https://github.com/gveres/donateacry-corpus.git",
+  "source_subdirectory": "donateacry_corpus_cleaned_and_updated_data",
+  "license": "Open Database License (ODbL); individual contents under Database Contents License (DbCL)",
+  "class_tag_mapping": {
+    "hu": "hungry",
+    "bp": "belly_pain",
+    "bu": "burping",
+    "dc": "discomfort",
+    "ti": "tired"
+  },
+  "copied_this_run": {
+    "hungry": 382,
+    "belly_pain": 16,
+    "burping": 8,
+    "discomfort": 27,
+    "tired": 24
+  },
+  "total_files_in_data_raw": {
+    "hungry": 764,
+    "belly_pain": 32,
+    "burping": 16,
+    "discomfort": 54,
+    "tired": 48
+  },
+  "skipped_unmapped_files": [],
+  "warning": "Labels are contributor-supplied suspected reasons, not clinical diagnoses. Review the source README and licence before redistribution."
+}
